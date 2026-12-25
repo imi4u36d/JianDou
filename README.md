@@ -279,6 +279,10 @@ npm run release:check
   </picture>
 </a>
 
+## More from the author
+
+[mimi](https://github.com/imi4u36d/mimi) — a local LLM console for Mac that orchestrates Splash / oMLX / MTPLX / MLX-Serve and serves OpenAI + Claude APIs on one local port.
+
 ## License
 
 This project is licensed under the [Apache License 2.0](./License).
